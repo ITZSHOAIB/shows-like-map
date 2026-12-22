@@ -45,7 +45,7 @@ The pages are built from generated data that isn't in git. `pnpm data` builds th
 
 ## Data and licences
 
-- **Code:** [MIT](LICENSE).
+- **Code:** [MIT](LICENSE), by [Sohab Sk](https://sohab.dev).
 - **Show data:** from [TVmaze](https://www.tvmaze.com/api) (CC BY-SA 4.0) and [Wikidata](https://www.wikidata.org/) (CC0).
 - **Our dataset:** the "shows like X" lists and reasons will be published under CC BY-SA 4.0.
 - Fetched and generated data is never committed (`data/` and `src/data/generated/` are git-ignored).

@@ -81,6 +81,7 @@ const large = largeImage || !image;
       <slot name="credits" />
       {path !== "/about/" && <p><a href="/about/">About, licences and corrections</a></p>}
       <p>Show data from <a href="https://www.tvmaze.com/">TVmaze</a> (CC BY-SA 4.0) and <a href="https://www.wikidata.org/">Wikidata</a> (CC0).</p>
+      {path === "/" && <p>Built by <a href="https://sohab.dev">Sohab Sk</a>.</p>}
     </footer>
   </body>
 </html>
